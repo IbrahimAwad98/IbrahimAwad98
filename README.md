@@ -95,6 +95,7 @@ public class Developer {
   <img src="https://img.shields.io/badge/JavaFX-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="JavaFX" />
   <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
   <img src="https://img.shields.io/badge/Jakarta%20EE-F8981D?style=flat-square" alt="Jakarta EE" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logoColor=black" alt="Power BI" />
   <img src="https://img.shields.io/badge/SCRUM-6DB33F?style=flat-square" alt="SCRUM" />
   <img src="https://img.shields.io/badge/CI%2FCD-22D3EE?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD" />
